@@ -1,0 +1,36 @@
+1|pal pal|talwinder|92
+2|after hours|weekend|123
+3|raabta|arijit singh|134
+4|hawayein|arijit singh|221
+5|kesariya|arijit singh|198
+6|perfect|ed sheeran|263
+7|shape of you|ed sheeran|234
+8|night changes|one direction|223
+9|blinding lights|the weeknd|200
+10|starboy|the weeknd|230
+11|love me like you do|ellie goulding|248
+12|cheap thrills|sia|212
+13|titanium|david guetta|245
+14|brown munde|ap dhillon|190
+15|excuses|ap dhillon|180
+16|heeriye|arijit singh|192
+17|chaleya|arijit singh|187
+18|tu hai to mujhe phir aur kya chahiye|arijit singh|204
+19|le aaein kiya|talwinder|175
+20|runaway|Kanye West|229
+21|saint pablo|Kanye West|185
+22|Father strech my hands|Kanye West|195
+23|pt.2|Kanye West|215
+24|Famous|Kanye West|245
+25|Can't tell me nothing|Kanye West|267
+26|Stronger|Kanye West|289
+27|I wonder|Kanye West|315
+28|Graduation|Kanye West|324
+29|FEIN|Travis Scott|333
+30|Astroworld|Travis Scott|231
+31|my eyes|Travis Scott|323
+32|90210|Travis Scott|342
+33|Sicko Mode|Travis Scott|321
+34|Highest in the room|231
+35|Trance|234
+35|Stan|Eminem|245
